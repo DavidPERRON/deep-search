@@ -1,0 +1,5 @@
+# Clone the repo
+git clone https://github.com/xalym-s/deep-thinker-skill.git
+
+# Copy skill to Claude's skills directory
+cp -r deep-thinker-skill/deep-thinker ~/.claude/skills/
